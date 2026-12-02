@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pac-Man Ghost AI Tile Analyzer</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0b1020; color: #f8fafc; margin: 2rem auto; max-width: 760px; padding: 0 1rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+    label { font-size: 0.85rem; color: #94a3b8; }
+    input, select { background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 0.35rem 0.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem; }
+    .card { background: #111827; border: 1px solid #334155; padding: 0.75rem; }
+  </style>
+</head>
+<body>
+  <h1>Pac-Man Ghost AI Target Tile Analyzer</h1>
+  <div class="controls">
+    <div><label>Pac-Man X <input id="px" type="number" value="14" min="0" max="27"></label></div>
+    <div><label>Pac-Man Y <input id="py" type="number" value="23" min="0" max="35"></label></div>
+    <div><label>Dir <select id="dir"><option>UP</option><option>DOWN</option><option>LEFT</option><option>RIGHT</option></select></label></div>
+  </div>
+  <div id="out" class="cards"></div>
+  <script>
+    function update() {
+      var x = Number(px.value), y = Number(py.value), d = dir.value;
+      var v = {UP:[0,-1], DOWN:[0,1], LEFT:[-1,0], RIGHT:[1,0]}[d];
+      var bx = 12, by = 18;
+      var pxT = [x + v[0]*4 - (d==="UP"?4:0), y + v[1]*4];
+      var piv = [x + v[0]*2 - (d==="UP"?2:0), y + v[1]*2];
+      var inkyT = [piv[0] + (piv[0]-bx), piv[1] + (piv[1]-by)];
+      out.innerHTML =
+        `<div class="card"><strong>Blinky</strong><div>(${x}, ${y})</div></div>` +
+        `<div class="card"><strong>Pinky</strong><div>(${pxT[0]}, ${pxT[1]})</div></div>` +
+        `<div class="card"><strong>Inky</strong><div>(${inkyT[0]}, ${inkyT[1]})</div></div>` +
+        `<div class="card"><strong>Clyde</strong><div>Dist&lt;8 -> (0, 34)</div></div>`;
+    }
+    px.oninput = py.oninput = dir.onchange = update;
+    update();
+  </script>
+</body>
+</html>
