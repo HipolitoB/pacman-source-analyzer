@@ -1,8 +1,18 @@
-# `pacman-source-analyzer` — Arcade Ghost AI State-Machine Visualizer
+# pacman-source-analyzer
 
-Interactive analyzer modeling classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and pathfinding states, verified with unit tests and CI.
+## About
 
-## Run Tests
+`pacman-source-analyzer` models classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and tile-grid state transitions in Python.
+
+## Features
+
+- **Ghost AI State Machine:** Simulates target-tile calculation for `Blinky`, `Pinky`, `Inky`, and `Clyde`.
+- **Unit-Tested Behavior:** Verifies mode switching and tile targeting in `tests/`.
+
+## How to Use
+
+### Run Tests
+
 ```bash
 python -m unittest discover -s tests -v
 ```
