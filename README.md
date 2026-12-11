@@ -1,9 +1,8 @@
-# pacman-source-analyzer
+# `pacman-source-analyzer` — Arcade Ghost AI State-Machine Visualizer
 
-Clean-room reproduction and tile-target analyzer for classic Namco arcade **Pac-Man Ghost AI** (Blinky, Pinky + original `UP` overflow bug, Inky vector doubling, and Clyde 8-tile scatter fallback), paired with an interactive browser tile calculator (`web/index.html`).
+Interactive analyzer modeling classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and pathfinding states, verified with unit tests and CI.
 
-## Run & Test
+## Run Tests
 ```bash
-python -m analyzer.ghost_ai
 python -m unittest discover -s tests -v
 ```
