@@ -1,5 +1,7 @@
 # pacman-source-analyzer
 
+[![CI](https://github.com/HipolitoB/pacman-source-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/HipolitoB/pacman-source-analyzer/actions/workflows/ci.yml)
+
 ## About
 
 `pacman-source-analyzer` models classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and tile-grid state transitions in Python.
