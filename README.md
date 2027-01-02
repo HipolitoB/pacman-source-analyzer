@@ -4,6 +4,8 @@
 
 ## About
 
+**Live Demo:** [https://hipolitob.github.io/pacman-source-analyzer/](https://hipolitob.github.io/pacman-source-analyzer/)
+
 `pacman-source-analyzer` models classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and tile-grid state transitions in Python.
 
 ## Features
