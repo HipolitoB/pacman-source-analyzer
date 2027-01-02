@@ -15,10 +15,17 @@
 
 ## Features
 
-- **Ghost AI State Machine:** Simulates target-tile calculation for `Blinky`, `Pinky`, `Inky`, and `Clyde`.
+- **Ghost AI State Machine:** Simulates target-tile calculation for `Blinky`, `Pinky`, `Inky`, and `Clyde` across `CHASE`, `SCATTER`, and `FRIGHTENED` modes.
+- **Interactive 28x36 Web Visualizer:** HTML5 `<canvas>` grid in `web/index.html` with click-to-move Pac-Man, Blinky/Clyde coordinates, Clyde's 8-tile scatter radius, and dashed targeting lines.
 - **Unit-Tested Behavior:** Verifies mode switching and tile targeting in `tests/`.
 
 ## How to Use
+
+### Run CLI
+
+```bash
+python -m analyzer --mode CHASE --px 14 --py 23 --dir UP
+```
 
 ### Run Tests
 
