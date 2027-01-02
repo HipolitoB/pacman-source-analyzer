@@ -8,6 +8,11 @@
 
 `pacman-source-analyzer` models classic arcade ghost targeting personalities (*Chase*, *Scatter*, *Frightened*) and tile-grid state transitions in Python.
 
+
+## Preview
+
+![Pac-Man Ghost AI Analyzer Live Demo](assets/demo-preview.png)
+
 ## Features
 
 - **Ghost AI State Machine:** Simulates target-tile calculation for `Blinky`, `Pinky`, `Inky`, and `Clyde`.
